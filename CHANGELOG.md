@@ -1,5 +1,19 @@
 # Changelog
 
+## 5.1.0
+
+- This fork is now Humanizer DE. The skill, plugins and marketplaces are named `humanizer-de`, so it installs alongside blader's `humanizer`. Use `/humanizer-de`. The GitHub CLI copy moved to `skills/humanizer-de/SKILL.md`.
+- Humanizer now edits German prose as well as English. It keeps the draft's language and checks patterns 1–26 with German forms, such as „nicht nur … sondern auch“, „spielt eine entscheidende Rolle“, sentences opening with „Darüber hinaus“ and „Gerne!“.
+- Added section G with three German patterns: English under German words (§27), nouns doing the verb's work (§28) and switching address and gender forms (§29). 29 patterns total.
+- German text uses German quote marks („…“, »…« or Swiss «…») and spaced en dashes. Headings follow German capitalization instead of title case. Modal particles such as „halt“ and „doch“ stay.
+- German rewrites now join runs of one-fact sentences. German AI text averages about 13 words per sentence; human German averages 15 to 21, depending on genre. A Before/After example shows the join.
+- §2 now cuts a closing guess about consequences that nothing in the text supports. The final check now covers spelling and grammar, including gender and case agreement in joined sentences.
+- German rewrites turn colon reveals into sentences. A broken sentence around a quotation is fixed while the quotation stays intact.
+- Section G now covers scaffolding that blind judges used to spot German AI text: „Erstens: … Zweitens:“, label paragraphs, announced overviews and closing tributes such as „Damit leistet die Arbeit einen Beitrag …“. It adds sentence-length guides per genre and a rule against paraphrasing a quote right before it.
+- German rewrites vary repeated paragraph openings, drop opening sentences that preview the next paragraphs' topics, and state the finding behind a vague result sentence.
+- German academic rewrites keep the writer's long sentences, technical lists, „wir“ and null results. In a blind test with 12 dissertation abstracts, smoothing them was what made text read as AI.
+- The German patterns draw on German Wikipedia's „Anzeichen für KI-generierte Inhalte“, Shaitarova et al. (SwissText 2024) and Baumartz et al. (2026).
+
 ## 5.0.0
 
 - Pasted text now returns just the finished rewrite. Ask to see the edits for a short explanation, or request a review for feedback without edits.

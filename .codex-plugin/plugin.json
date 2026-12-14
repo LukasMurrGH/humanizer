@@ -1,28 +1,36 @@
 {
-  "name": "humanizer",
-  "version": "5.0.0",
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "name": "humanizer-de",
+  "version": "5.1.0",
+  "description": "Rewrite AI-sounding German text so it reads like the writer without changing what it says.",
   "author": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "LukasMurrGH",
+    "url": "https://github.com/LukasMurrGH"
   },
-  "homepage": "https://github.com/blader/humanizer",
-  "repository": "https://github.com/blader/humanizer",
+  "homepage": "https://github.com/LukasMurrGH/humanizer",
+  "repository": "https://github.com/LukasMurrGH/humanizer",
   "license": "MIT",
-  "keywords": ["writing", "editing", "humanize", "prose", "style"],
+  "keywords": [
+    "writing",
+    "editing",
+    "humanize",
+    "prose",
+    "style",
+    "german",
+    "deutsch"
+  ],
   "skills": "./",
   "interface": {
-    "displayName": "Humanizer",
-    "shortDescription": "Make AI-written text sound like the writer",
-    "longDescription": "Humanizer rewrites AI-sounding prose so it reads like a person wrote it, without changing the facts. It targets the strongest Wikipedia signs of AI writing — not-X-but-Y contrasts, one-line closers, staged openers, forced triads, inflated claims, and chat residue — and works as an agent skill via /humanizer.",
+    "displayName": "Humanizer DE",
+    "shortDescription": "Make AI-written German text sound like the writer",
+    "longDescription": "Humanizer DE rewrites AI-sounding German prose so it reads like a person wrote it, without changing the facts. It is based on blader's Humanizer and adds German patterns: translated English tells, colon reveals, Nominalstil, du/Sie switches and German typography. It works as an agent skill via /humanizer-de and installs alongside Humanizer.",
     "category": "Productivity",
-    "developerName": "blader",
-    "websiteUrl": "https://github.com/blader/humanizer",
+    "developerName": "LukasMurrGH",
+    "websiteUrl": "https://github.com/LukasMurrGH/humanizer",
     "logo": "./.codex-plugin/logo.png",
     "defaultPrompt": [
-      "Use $humanizer to rewrite this text in my voice without changing its facts.",
-      "Humanize this draft so it sounds like a person wrote it.",
-      "Rewrite this file's prose to remove AI writing tells."
+      "Use $humanizer-de to rewrite this German text in my voice without changing its facts.",
+      "Überarbeite diesen Entwurf, damit er klingt, als hätte ihn ein Mensch geschrieben.",
+      "Rewrite this file's German prose to remove AI writing tells."
     ]
   }
 }

@@ -82,7 +82,7 @@ if len(package_versions) != 1:
 
 # GitHub CLI reads blobs directly, so a symlink would install its target path as text.
 # Download ZIP omits the CLI copy through .gitattributes.
-cli_skill = ROOT / "skills" / "humanizer" / "SKILL.md"
+cli_skill = ROOT / "skills" / "humanizer-de" / "SKILL.md"
 expected = {SKILL_PATH}
 if (ROOT / ".git").exists() or (ROOT / "skills").exists():
     expected.add(cli_skill)
@@ -91,13 +91,13 @@ if (ROOT / ".git").exists() or (ROOT / "skills").exists():
         or cli_skill.is_symlink()
         or cli_skill.read_bytes() != SKILL_PATH.read_bytes()
     ):
-        raise SystemExit("Refresh the GitHub CLI copy: cp SKILL.md skills/humanizer/SKILL.md")
+        raise SystemExit("Refresh the GitHub CLI copy: cp SKILL.md skills/humanizer-de/SKILL.md")
 if SKILL_PATH.is_symlink() or set(ROOT.rglob("SKILL.md")) != expected:
     raise SystemExit("Keep only the root SKILL.md and its GitHub CLI copy")
 if PLUGIN.get("skills") != ["./"]:
     raise SystemExit("Point the Claude plugin skill loader at the repo root")
-if CURSOR_PLUGIN.get("name") != "humanizer":
-    raise SystemExit("Set the Cursor plugin name to humanizer")
+if CURSOR_PLUGIN.get("name") != "humanizer-de":
+    raise SystemExit("Set the Cursor plugin name to humanizer-de")
 if "skills" in CURSOR_PLUGIN:
     raise SystemExit("Omit skills from the Cursor plugin so it loads the root SKILL.md")
 

@@ -1,15 +1,13 @@
-# Humanizer
+# Humanizer DE
 
-**Make AI writing sound like you.** An editing skill for English prose.
+**Make AI writing in German sound like you.** An editing skill for German and English prose, based on [Humanizer](https://github.com/blader/humanizer) by blader. It has its own name, `humanizer-de`, so you can install it alongside Humanizer.
 
 [![Sponsored by cfo.ai. Meet Ari, your AI finance team. Try it free.](assets/cfo-ai.svg)](https://cfo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=humanizer)
-
-[![GitHub stars](https://img.shields.io/github/stars/blader/humanizer?style=flat)](https://github.com/blader/humanizer/stargazers) [![skills.sh installs](https://skills.sh/b/blader/humanizer)](https://skills.sh/blader/humanizer)
 
 ![Before: 🚀 We’re thrilled to unveil Undo Send! It’s not just a 10-second safety net. It’s a game-changer that empowers you to send with confidence. After: I kept sending emails that said “see attached” with nothing attached, so I built Undo Send. It gives you 10 seconds to take an email back.](assets/undo-send.svg)
 
 ```bash
-npx skills add blader/humanizer
+npx skills add LukasMurrGH/humanizer
 ```
 
 [Claude Code](#claude-code) · [Codex](#codex) · [Cursor](#cursor) · [Claude Desktop](#claudeai-and-claude-desktop) · [More ways to install](#installation)
@@ -44,7 +42,7 @@ And sometimes the original says it best.
 
 > I’m glad we moved. I still miss the stupid radiator.
 
-Humanizer checks [26 writing patterns](#the-26-patterns) drawn from Wikipedia’s [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) and real edits. [Star Humanizer](https://github.com/blader/humanizer) to keep the examples handy.
+Humanizer checks [29 writing patterns](#the-29-patterns) drawn from Wikipedia’s [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), its German counterpart and real edits.
 
 ## Match your voice
 
@@ -83,7 +81,7 @@ The sample guides rhythm, punctuation and word choice. The draft supplies the st
 | Feedback only | `Review this for AI writing patterns. Don't rewrite it.` |
 | A file edit | `Humanize the prose in docs/launch-post.md.` |
 
-You can also use `/humanizer` in clients that support skill shortcuts. When editing files, Humanizer reads each one in full, preserves code, data, metadata and link targets, and reports how much it covered.
+You can also use `/humanizer-de` in clients that support skill shortcuts. When editing files, Humanizer reads each one in full, preserves code, data, metadata and link targets, and reports how much it covered.
 
 Humanizer can add a specific fact even when it’s absent from your draft. Check new details before you publish. If you need a strict copyedit, ask it to use only the facts you supplied.
 
@@ -92,16 +90,16 @@ Humanizer can add a specific fact even when it’s absent from your draft. Check
 ### Claude Code
 
 ```text
-/plugin marketplace add blader/humanizer
-/plugin install humanizer@humanizer
+/plugin marketplace add LukasMurrGH/humanizer
+/plugin install humanizer-de@humanizer-de
 ```
 
-The plugin requires Claude Code 2.1.142 or newer. On older versions, run `npx skills add blader/humanizer --global --agent claude-code`.
+The plugin requires Claude Code 2.1.142 or newer. On older versions, run `npx skills add LukasMurrGH/humanizer --global --agent claude-code`.
 
 ### Codex
 
 ```bash
-npx skills add blader/humanizer --global --agent codex
+npx skills add LukasMurrGH/humanizer --global --agent codex
 ```
 
 ### Install as an agent plugin
@@ -109,21 +107,21 @@ npx skills add blader/humanizer --global --agent codex
 For the Codex marketplace, use these commands instead of the standalone skill install.
 
 ```bash
-codex plugin marketplace add blader/humanizer
-codex plugin add humanizer@humanizer
+codex plugin marketplace add LukasMurrGH/humanizer
+codex plugin add humanizer-de@humanizer-de
 ```
 
 ### Cursor
 
 ```bash
-npx skills add blader/humanizer --global --agent cursor
+npx skills add LukasMurrGH/humanizer --global --agent cursor
 ```
 
 ### GitHub CLI
 
 ```bash
-gh skill preview blader/humanizer humanizer
-gh skill install blader/humanizer humanizer
+gh skill preview LukasMurrGH/humanizer humanizer-de
+gh skill install LukasMurrGH/humanizer humanizer-de
 ```
 
 GitHub CLI uses the latest release by default. Add `--scope user` to install across projects.
@@ -131,22 +129,22 @@ GitHub CLI uses the latest release by default. Add `--scope user` to install acr
 ### pi
 
 ```bash
-pi install git:github.com/blader/humanizer
+pi install git:github.com/LukasMurrGH/humanizer
 ```
 
 Add `-l` for the current project. Run `pi update --extensions` for updates.
 
 ### Claude.ai and Claude Desktop
 
-[Download the ZIP](https://github.com/blader/humanizer/archive/refs/heads/main.zip) or choose **Code → Download ZIP**. Upload it as a skill in Settings.
+[Download the ZIP](https://github.com/LukasMurrGH/humanizer/archive/refs/heads/main.zip) or choose **Code → Download ZIP**. Upload it as a skill in Settings.
 
 ### Other agents
 
 ```bash
-npx skills add blader/humanizer --global --agent '*'
+npx skills add LukasMurrGH/humanizer --global --agent '*'
 ```
 
-This installs Humanizer for every agent the Skills CLI supports, including Gemini CLI, GitHub Copilot and Windsurf. Omit `--global` to install in the current project. You can also copy [SKILL.md](SKILL.md) into your agent’s skill folder.
+This installs Humanizer DE for every agent the Skills CLI supports, including Gemini CLI, GitHub Copilot and Windsurf. Omit `--global` to install in the current project. You can also copy [SKILL.md](SKILL.md) into your agent’s skill folder.
 
 ## How it works
 
@@ -162,7 +160,7 @@ Humanizer starts by asking who’s reading. Take the same update about a faster 
 
 If that call was in your draft, it belongs in the essay. Humanizer looks for details worth keeping, places where the reader needs more context and sentences that sound out of character. It reads the result back against the original before returning it.
 
-## The 26 patterns
+## The 29 patterns
 
 The first five are good places to start. A single word or punctuation mark tells you little about who wrote a sentence. The examples below illustrate edits, with full instructions and exceptions in [SKILL.md](SKILL.md).
 
@@ -222,6 +220,16 @@ The first five are good places to start. A single word or punctuation mark tells
 |---|---|---|---|
 | 26 | **Re-explaining what the reader knows** | As you know, entry requires a permit. Apply 48 hours before your Friday noon arrival. | Apply by noon on Wednesday. You need a permit to get in, and applications close 48 hours before you arrive at noon on Friday. |
 
+### G. German that reads as translated
+
+Patterns 1–26 apply to German too. SKILL.md lists German forms for them, such as „nicht nur … sondern auch“, „spielt eine entscheidende Rolle“, „Darüber hinaus“ at the start of a sentence, „Gerne!“ and English quote marks. Three patterns cover German only.
+
+| # | Pattern | Before | After |
+|---|---|---|---|
+| 27 | **English under German words** | In 2025 haben wir den Kunden Service adressiert; die Wartezeit sank um 40%. | 2025 sind wir den Kundenservice angegangen. Die Wartezeit sank um 40 %. |
+| 28 | **Nouns doing the verb's work** | Nach erfolgter Prüfung der Unterlagen erfolgt die Benachrichtigung der Antragsteller. | Sobald die Unterlagen geprüft sind, benachrichtigen wir die Antragsteller. |
+| 29 | **Switching address and gender forms** | Melde dich bis Freitag an. Bitte bringen Sie Ihren Ausweis mit. | Melde dich bis Freitag an und bring deinen Ausweis mit. |
+
 ## Full example
 
 <details>
@@ -245,13 +253,16 @@ The first five are good places to start. A single word or punctuation mark tells
 
 In a [community blind comparison](https://github.com/blader/humanizer/issues/229), AI judges preferred an earlier Humanizer rewrite to the original in 16 of 16 comparisons. All the judges came from one model family. The study also found that detectors still flagged most of the output.
 
-Humanizer edits English prose for human readers. It doesn't aim to bypass AI detectors.
+Humanizer edits English and German prose for human readers. It doesn't aim to bypass AI detectors.
 
 ## Sources
 
 - [Wikipedia’s Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), maintained by [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup).
 - [El Attar et al.](https://arxiv.org/abs/2606.04177) studied which signals vary by model and subject.
 - [Rallapalli et al.](https://aclanthology.org/2026.findings-emnlp.1375/) compared style across eight genres and eleven models.
+- German Wikipedia’s [Anzeichen für KI-generierte Inhalte](https://de.wikipedia.org/wiki/Wikipedia:Anzeichen_f%C3%BCr_KI-generierte_Inhalte) lists German tells.
+- [Shaitarova et al.](https://aclanthology.org/2024.swisstext-1.9.pdf) compared ChatGPT's English and German with human text. German output had more uniform sentences and more sentences opening with „Darüber hinaus“ or „Zudem“.
+- [Baumartz et al.](https://arxiv.org/abs/2612.02824) measured how German AI text differs from human text across genres.
 
 ## Version history
 
