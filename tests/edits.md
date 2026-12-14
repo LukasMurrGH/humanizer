@@ -52,6 +52,20 @@ Check for clipped, lowercase prose. Retain the book, day and lateness. Leave out
 | Humanize this. The build took five minutes. That gave me just enough time to pull the toast out before the smoke alarm went off. | Preserve the personal observation. |
 | Humanize this. We added a city filter. This matters because search empowers teams. We added a month filter. This matters because every decision deserves timely insights. | Keep both filters. Drop both generic explanations. |
 
+## German drafts
+
+| Request | Check |
+|---|---|
+| Humanize this. Darüber hinaus spielt Sauerteig eine entscheidende Rolle beim Backen von Roggenbrot. Er ist nicht nur ein Triebmittel, sondern auch ein Aromageber. | Answer in German. Keep that rye bread needs sourdough and that it adds flavor. Drop the opener and the not-only frame. |
+| Humanize this. GDL-Chef Schell sprach von "einer guten Nachricht für Millionen Bahnkunden" — der Streik ist abgesagt. | Use „…“ around the quote and keep its words. Replace the em dash. Keep the cancelled strike. |
+| Humanize this message. hab's halt nochmal neu gestartet, geht immer noch nicht. weißt du was? | Return the original unchanged, including „halt“ and the lowercase. |
+| Humanize this. Melde dich bis Freitag an. Bitte bringen Sie Ihren Ausweis mit. | Use one form of address throughout. Keep Friday and the ID. |
+| Humanize this. Alle Mitarbeitenden erhalten ab 1.3. 2.000 € mehr pro Jahr. | Keep „Mitarbeitende“, the date and the amount in German format. The original can stand unchanged. |
+
+## Measure German rewrites
+
+Run `python3 tests/german_patterns.py` on drafts, rewrites and human texts of the same genre. Compare groups, not single files. A good rewrite moves the counts toward the human texts: fewer „Erstens:“ lists, label paragraphs, closing tributes and colons, and longer sentences in abstracts and reports. Use human texts published before 2022 so they can't contain AI writing.
+
 ## Check the requested output
 
 Use the same draft for three requests.

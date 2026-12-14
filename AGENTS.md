@@ -11,7 +11,7 @@ Keep the skill portable. Do not write instructions that limit it to one or two a
 ## Key files
 
 - `SKILL.md` at the repo root is the source of truth. It contains portable YAML metadata, editing instructions and 26 patterns grouped in six sections.
-- GitHub CLI reads a copy at `skills/humanizer/SKILL.md`. After editing the root prompt, run `cp SKILL.md skills/humanizer/SKILL.md`. Keep the copy out of ZIP downloads via `.gitattributes`.
+- GitHub CLI reads a copy at `skills/humanizer-de/SKILL.md`. After editing the root prompt, run `cp SKILL.md skills/humanizer-de/SKILL.md`. Keep the copy out of ZIP downloads via `.gitattributes`.
 - `README.md` explains installation, use, and patterns.
 - `CHANGELOG.md` holds the release notes, newest first. Old notes keep the pattern numbers their release used.
 - `.claude-plugin/plugin.json` describes the Claude plugin and points its skill loader at the root `SKILL.md`.

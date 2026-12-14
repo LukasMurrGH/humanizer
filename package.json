@@ -1,11 +1,15 @@
 {
-  "name": "humanizer",
+  "name": "humanizer-de",
   "private": true,
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "description": "Rewrite AI-sounding German text so it reads like the writer without changing what it says.",
   "license": "MIT",
-  "repository": "github:blader/humanizer",
-  "keywords": ["pi-package"],
+  "repository": "github:LukasMurrGH/humanizer",
+  "keywords": [
+    "pi-package"
+  ],
   "pi": {
-    "skills": ["./"]
+    "skills": [
+      "./"
+    ]
   }
 }

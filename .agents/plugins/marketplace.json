@@ -1,8 +1,8 @@
 {
-  "name": "humanizer",
+  "name": "humanizer-de",
   "plugins": [
     {
-      "name": "humanizer",
+      "name": "humanizer-de",
       "source": {
         "source": "local",
         "path": "./"
